@@ -1,0 +1,15 @@
+# Ignore Visual Studio
+.vs/
+bin/
+obj/
+
+# Ignore Angular
+node_modules/
+dist/
+
+# Logs & temp
+*.log
+*.tmp
+*.user
+*.suo
+*.vsidx
